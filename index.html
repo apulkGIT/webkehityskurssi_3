@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        /* sivun asetukset */
+        body {
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        
+        video {
+            position: fixed;
+            right: 0;
+            bottom: 0;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: -1;
+        }
+
+        .content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            color: azure;
+            text-align: center;
+            font-size: 35px;
+            z-index: 1;
+        }
+
+        .button-link {
+            background-color: rgb(134,22,30);
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            padding: 10px 20px;
+            color: azure;
+        }
+        
+        .button-link:hover {
+            background-color: blue;
+            cursor: wait;
+            color: blue;
+        }
+
+    </style>
+    <title>Testi sivu</title>
+</head>
+<body>
+    <video autoplay loop muted>
+       <source src="video.mp4" type="video/mp4">
+    </video>
+    <div class="content">
+        <p>Tervetuloa sivuille</p>
+        <a href="#" class="button-link">Tästä pääset sivuille</a>
+    </div>
+</body>
+</html>
